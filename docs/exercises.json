@@ -1,0 +1,562 @@
+[
+  {
+    "id": "slow-paced-breathing",
+    "name": "Slow paced breathing",
+    "tags": [
+      "Calm",
+      "Heart"
+    ],
+    "description": "Settle into a steady rhythm with equal breaths.",
+    "instructions": "Keep your shoulders loose. Let the breath stay small and easy.",
+    "measured": "Heart rate variability (HRV) tends to rise during practice and sometimes afterward. In 84 students, six breaths/min raised HRV more than box or 4‑7‑8 breathing.",
+    "reported": "Some feel physically loose or mentally quieter. In 400 adults, stress improved just as much at 12 breaths/min as at 5.5 over four weeks.",
+    "anecdote": "One person felt restless at first and noticed relaxed muscles the next day.",
+    "sources": [
+      {
+        "title": "Study 35623448",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35623448/"
+      },
+      {
+        "title": "Study 39864026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39864026/"
+      },
+      {
+        "title": "Study 38092805",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38092805/"
+      },
+      {
+        "title": "Personal account",
+        "url": "https://www.reddit.com/r/breathwork/comments/12bav9j"
+      }
+    ],
+    "steps": [
+      {
+        "cue": "Inhale",
+        "seconds": 5
+      },
+      {
+        "cue": "Exhale",
+        "seconds": 5
+      }
+    ]
+  },
+  {
+    "id": "extended-exhale",
+    "name": "Extended exhale",
+    "tags": [
+      "Relief",
+      "Calm"
+    ],
+    "description": "Take a little longer to breathe out and unwind.",
+    "instructions": "Breathe out gently without squeezing out the last bit of air.",
+    "measured": "Six breaths/min can raise HRV. The specific ratio has no clear advantage over equal timing.",
+    "reported": "Stress scores fell with both equal and longer exhales in a 12-week trial. Choose whichever feels easier.",
+    "anecdote": "One contributor preferred a longer exhale for stress and box breathing for focus.",
+    "sources": [
+      {
+        "title": "Study 39864026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39864026/"
+      },
+      {
+        "title": "Study 36871835",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36871835/"
+      },
+      {
+        "title": "Personal account",
+        "url": "https://www.reddit.com/r/breathwork/comments/1yg41e6/which_breathing_technique_do_you_use_most_on/"
+      }
+    ],
+    "steps": [
+      {
+        "cue": "Inhale",
+        "seconds": 4
+      },
+      {
+        "cue": "Exhale",
+        "seconds": 6
+      }
+    ]
+  },
+  {
+    "id": "belly-breathing",
+    "name": "Belly breathing",
+    "tags": [
+      "Focus",
+      "Calm"
+    ],
+    "description": "Let your abdomen move gently with each breath.",
+    "instructions": "Rest one hand on your belly. Feel it rise and fall without forcing it.",
+    "measured": "A small training trial found lower salivary cortisol and better sustained attention after 20 sessions. The training also slowed breathing.",
+    "reported": "Participants reported fewer negative feelings after training. Evidence for instant relief is thinner.",
+    "anecdote": "Some people say deliberate deep breathing worsens anxiety. This account concerns deep breathing generally.",
+    "sources": [
+      {
+        "title": "Study 31436595",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31436595/"
+      },
+      {
+        "title": "Study 28626434",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28626434/"
+      },
+      {
+        "title": "Personal account",
+        "url": "https://www.reddit.com/r/Anxietyhelp/comments/oxwu37"
+      }
+    ],
+    "steps": [
+      {
+        "cue": "Inhale",
+        "seconds": 4
+      },
+      {
+        "cue": "Exhale",
+        "seconds": 4
+      }
+    ]
+  },
+  {
+    "id": "cyclic-sighing",
+    "name": "Cyclic sighing",
+    "tags": [
+      "Mood",
+      "Relief"
+    ],
+    "description": "Pair a two-part inhale with an easy, long sigh.",
+    "instructions": "Take a small second sip of air only if comfortable. Skip it if you feel full. Return to normal breathing between sighs as needed.",
+    "measured": "Five minutes daily for a month produced a stronger drop in respiratory rate than mindfulness meditation in one trial.",
+    "reported": "Positive mood improved more than with meditation. The trial does not establish that one sigh stops panic.",
+    "anecdote": "One person described rapid mental calm and dizziness when rushing.",
+    "sources": [
+      {
+        "title": "Study 36630953",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36630953/"
+      },
+      {
+        "title": "Personal account",
+        "url": "https://www.reddit.com/r/OCD/comments/1qyssr8"
+      }
+    ],
+    "steps": [
+      {
+        "cue": "Inhale",
+        "seconds": 3
+      },
+      {
+        "cue": "Sip in",
+        "seconds": 1
+      },
+      {
+        "cue": "Sigh out",
+        "seconds": 6
+      }
+    ]
+  },
+  {
+    "id": "box-breathing",
+    "name": "Box breathing",
+    "tags": [
+      "Focus",
+      "Calm"
+    ],
+    "description": "Follow four equal phases with two short pauses.",
+    "instructions": "Pause gently after each inhale and exhale. Skip holds if uncomfortable.",
+    "measured": "A review found inconsistent effects on autonomic measures. One comparison found smaller HRV increases than at six breaths/min.",
+    "reported": "Some trials suggest short-term stress relief. The direct comparison found no meaningful mood change.",
+    "anecdote": "A contributor used counting to focus before starting several tasks.",
+    "sources": [
+      {
+        "title": "Study 42768274",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42768274/"
+      },
+      {
+        "title": "Study 39864026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39864026/"
+      },
+      {
+        "title": "Personal account",
+        "url": "https://www.reddit.com/r/breathwork/comments/1yg41e6/which_breathing_technique_do_you_use_most_on/"
+      }
+    ],
+    "steps": [
+      {
+        "cue": "Inhale",
+        "seconds": 4
+      },
+      {
+        "cue": "Hold",
+        "seconds": 4
+      },
+      {
+        "cue": "Exhale",
+        "seconds": 4
+      },
+      {
+        "cue": "Hold",
+        "seconds": 4
+      }
+    ]
+  },
+  {
+    "id": "4-7-8-breathing",
+    "name": "4-7-8 breathing",
+    "tags": [
+      "Sleep",
+      "Calm"
+    ],
+    "description": "Follow a counted breath with a longer pause.",
+    "instructions": "The seven-count hold may feel demanding. Skip this if holds cause anxiety. This guide uses three cycles.",
+    "measured": "Heart rate and systolic pressure fell immediately in a young-adult study. Both groups did the exercise. A separate comparison found no meaningful blood pressure change.",
+    "reported": "The comparison also found no clear mood shift. Evidence for falling asleep faster with this exact pattern is limited.",
+    "anecdote": "One person said it helped them fall asleep. Another felt more anxious during the hold.",
+    "sources": [
+      {
+        "title": "Study 35822447",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35822447/"
+      },
+      {
+        "title": "Study 39864026",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39864026/"
+      },
+      {
+        "title": "Personal account",
+        "url": "https://www.reddit.com/r/Meditation/comments/17pko1j"
+      },
+      {
+        "title": "Personal account",
+        "url": "https://www.reddit.com/r/Meditation/comments/1t6gn25"
+      }
+    ],
+    "steps": [
+      {
+        "cue": "Inhale",
+        "seconds": 4
+      },
+      {
+        "cue": "Hold",
+        "seconds": 7
+      },
+      {
+        "cue": "Exhale",
+        "seconds": 8
+      }
+    ],
+    "rounds": 3
+  },
+  {
+    "id": "bedtime-breathing",
+    "name": "Bedtime breathing",
+    "tags": [
+      "Sleep",
+      "Calm"
+    ],
+    "description": "Ease into rest with a quiet, unhurried exhale.",
+    "instructions": "Lie comfortably. Let your jaw soften and keep your eyes relaxed.",
+    "measured": "Sleep studies using wearable movement monitors or laboratory recordings were inconclusive.",
+    "reported": "Seven studies using self-reports suggested better or longer sleep. Feeling rested is meaningful even when recorded sleep changes little.",
+    "anecdote": "One contributor described unwinding before bed with resonance breathing.",
+    "sources": [
+      {
+        "title": "Study 41886931",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41886931/"
+      },
+      {
+        "title": "Personal account",
+        "url": "https://www.reddit.com/r/breathwork/comments/1yg41e6/which_breathing_technique_do_you_use_most_on/"
+      }
+    ],
+    "steps": [
+      {
+        "cue": "Inhale",
+        "seconds": 4
+      },
+      {
+        "cue": "Exhale",
+        "seconds": 6
+      }
+    ]
+  },
+  {
+    "id": "humming-breath",
+    "name": "Humming breath",
+    "tags": [
+      "Calm",
+      "Focus"
+    ],
+    "description": "Feel a gentle vibration as you hum on the exhale.",
+    "instructions": "Bhramari. Keep your lips lightly together and hum softly at a comfortable pitch.",
+    "measured": "A 16-person pilot found higher HRV with both humming and silent slow breathing. A separate small study found improved attention scores and lower systolic pressure afterward.",
+    "reported": "People felt more relaxed during humming, silent breathing and quiet rest. Humming had no clear advantage in the pilot.",
+    "anecdote": "",
+    "sources": [
+      {
+        "title": "Study 40482984",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40482984/"
+      },
+      {
+        "title": "Study 39444672",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39444672/"
+      }
+    ],
+    "steps": [
+      {
+        "cue": "Inhale",
+        "seconds": 4
+      },
+      {
+        "cue": "Hum out",
+        "seconds": 6
+      }
+    ]
+  },
+  {
+    "id": "alternate-nostril",
+    "name": "Alternate nostril",
+    "tags": [
+      "Heart",
+      "Calm"
+    ],
+    "description": "Switch sides slowly without holding your breath.",
+    "instructions": "Nadi Shodhana. Gently close the opposite nostril with a finger for each cue. Stop if congested.",
+    "measured": "A pooled analysis of six trials suggested lower blood pressure. The results varied substantially between studies.",
+    "reported": "Some studies examined fatigue and memory. Reliable effects on how energetic or focused someone feels remain uncertain.",
+    "anecdote": "",
+    "sources": [
+      {
+        "title": "Study 39008954",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39008954/"
+      }
+    ],
+    "steps": [
+      {
+        "cue": "In left",
+        "seconds": 4
+      },
+      {
+        "cue": "Out right",
+        "seconds": 4
+      },
+      {
+        "cue": "In right",
+        "seconds": 4
+      },
+      {
+        "cue": "Out left",
+        "seconds": 4
+      }
+    ]
+  },
+  {
+    "id": "rapid-yogic-breathing",
+    "name": "Rapid yogic breathing",
+    "tags": [
+      "Energy",
+      "Focus"
+    ],
+    "description": "Explore the evidence on alertness and vigor.",
+    "instructions": "Kapalabhati uses active exhales. Blood pressure can rise. For a gentler focus exercise try belly breathing.",
+    "measured": "Heart rate and blood pressure can rise during Kapalabhati. In a 30-person study of rapid yoga breathing, attention scores and diastolic pressure rose afterward.",
+    "reported": "Participants reported more mental energy and less negative mood after the rapid session. No evidence here of all-day energy.",
+    "anecdote": "",
+    "sources": [
+      {
+        "title": "Study 34188389",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34188389/"
+      },
+      {
+        "title": "Study 39444672",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39444672/"
+      }
+    ],
+    "alternative": "belly-breathing"
+  },
+  {
+    "id": "bellows-breathing",
+    "name": "Bellows breathing",
+    "tags": [
+      "Energy"
+    ],
+    "description": "Learn about the activating effects of Bhastrika.",
+    "instructions": "Both phases are forceful. Evidence for better energy is limited and pressure can rise. Consider gentle humming for attention.",
+    "measured": "Pulse and diastolic pressure rose during one protocol. A separate study found fewer premature responses on a reaction task.",
+    "reported": "Better impulse control on one task does not tell us whether people felt alert or less tired.",
+    "anecdote": "",
+    "sources": [
+      {
+        "title": "Study 34188389",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34188389/"
+      },
+      {
+        "title": "Study 24422341",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24422341/"
+      }
+    ],
+    "alternative": "humming-breath"
+  },
+  {
+    "id": "fast-breathing-with-holds",
+    "name": "Fast breathing with holds",
+    "tags": [
+      "Energy"
+    ],
+    "description": "Explore why some people report a burst of energy.",
+    "instructions": "Wim Hof–style sessions can cause dizziness and fainting. Never practice in water, standing or driving. A gentle focus alternative is belly breathing.",
+    "measured": "Overbreathing can lower carbon dioxide and cause tingling or lightheadedness. These sensations are unreliable indicators of benefit.",
+    "reported": "In 200 young adults, three weeks of intensive practice did not outperform a gentler breathing comparison on stress, anxiety or sleep impairment.",
+    "anecdote": "One person reported early bursts of energy and focus that faded within days, with fatigue on some days. Cold showers also featured.",
+    "sources": [
+      {
+        "title": "Study 39043650",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39043650/"
+      },
+      {
+        "title": "Cleveland Clinic",
+        "url": "https://my.clevelandclinic.org/health/diseases/hyperventilation"
+      },
+      {
+        "title": "Personal account",
+        "url": "https://www.reddit.com/r/wimhof/comments/1em8wo3"
+      }
+    ],
+    "alternative": "belly-breathing"
+  },
+  {
+    "id": "circular-breathwork",
+    "name": "Circular breathwork",
+    "tags": [
+      "Mood"
+    ],
+    "description": "Understand intense experiences and their limits.",
+    "instructions": "Conscious connected or Holotropic sessions can cause altered awareness. For a gentle mood practice try cyclic sighing.",
+    "measured": "A session study linked lower exhaled carbon dioxide to stronger altered states. This association cannot establish a treatment effect.",
+    "reported": "Some participants reported a changed sense of self. An intense experience does not establish lasting emotional recovery.",
+    "anecdote": "",
+    "sources": [
+      {
+        "title": "Study 40223145",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40223145/"
+      },
+      {
+        "title": "Study 37923236",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37923236/"
+      }
+    ],
+    "alternative": "cyclic-sighing"
+  },
+  {
+    "id": "breath-retention",
+    "name": "Breath retention",
+    "tags": [],
+    "description": "Learn how sustained holds can affect blood pressure.",
+    "instructions": "Kumbhaka can increase pressure and lead to fainting. For relaxation try an easy extended exhale.",
+    "measured": "Blood pressure increased during holds in one small physiology study. Timing matters when comparing results.",
+    "reported": "The study does not establish a calming or energy benefit. Holds can feel uncomfortable.",
+    "anecdote": "A 4‑7‑8 practitioner specifically identified holding as anxiety-provoking.",
+    "sources": [
+      {
+        "title": "Study 34188389",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34188389/"
+      },
+      {
+        "title": "Personal account",
+        "url": "https://www.reddit.com/r/Meditation/comments/1t6gn25"
+      }
+    ],
+    "alternative": "extended-exhale"
+  },
+  {
+    "id": "pursed-lip-breathing",
+    "name": "Pursed-lip breathing",
+    "tags": [
+      "Breath",
+      "Relief"
+    ],
+    "description": "Slow the outflow of air through softly pursed lips.",
+    "instructions": "Breathe in gently through your nose. Exhale softly through lips shaped as if cooling soup. Follow your clinician’s plan for COPD.",
+    "measured": "In COPD exercise studies, breathing rate and air moved per minute fell. Six-minute walking distance did not clearly improve.",
+    "reported": "In a broader review, pursed-lip and/or belly breathing modestly eased breathlessness on average, below the usual threshold for a noticeable change. Quality of life improved more consistently.",
+    "anecdote": "",
+    "sources": [
+      {
+        "title": "Study 28969859",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28969859/"
+      },
+      {
+        "title": "Study 39477355",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39477355/"
+      }
+    ],
+    "steps": [
+      {
+        "cue": "Inhale",
+        "seconds": 2
+      },
+      {
+        "cue": "Exhale",
+        "seconds": 4
+      }
+    ]
+  },
+  {
+    "id": "buteyko",
+    "name": "Buteyko",
+    "tags": [
+      "Breath"
+    ],
+    "description": "Learn about reduced-volume breathing for asthma.",
+    "instructions": "Ask a respiratory professional about retraining. Continue prescribed medicines. The alternative below is for relaxation only.",
+    "measured": "An asthma trial found less reliever use without clear improvement in lung function or airway responsiveness.",
+    "reported": "People reported fewer asthma symptoms at six months. This is an add-on to asthma care.",
+    "anecdote": "",
+    "sources": [
+      {
+        "title": "Study 12885982",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12885982/"
+      },
+      {
+        "title": "Cleveland Clinic",
+        "url": "https://www.cochrane.org/evidence/CD001277_breathing-exercises-asthma"
+      }
+    ],
+    "alternative": "belly-breathing"
+  },
+  {
+    "id": "inspiratory-muscle-training",
+    "name": "Inspiratory muscle training",
+    "tags": [
+      "Heart",
+      "Breath"
+    ],
+    "description": "Explore training against resistance with a device.",
+    "instructions": "Resistance needs individual calibration. Ask your clinician to select the device and load. For a device-free relaxation session try paced breathing.",
+    "measured": "A six-week trial in 36 adults aged 50–79 with elevated systolic pressure found lower systolic pressure and better blood vessel function.",
+    "reported": "This trial does not establish an immediate sensation of calm or extra energy.",
+    "anecdote": "",
+    "sources": [
+      {
+        "title": "Study 34184544",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34184544/"
+      }
+    ],
+    "alternative": "slow-paced-breathing"
+  },
+  {
+    "id": "sudarshan-kriya",
+    "name": "Sudarshan Kriya",
+    "tags": [
+      "Mood",
+      "Calm"
+    ],
+    "description": "Explore research on the SKY breathing program.",
+    "instructions": "Learn the full sequence with a trained instructor. Try simple paced breathing as a separate everyday practice.",
+    "measured": "The university trial focused on questionnaire outcomes. It cannot isolate one breathing rhythm from the broader program.",
+    "reported": "Students reported less stress and depression and more positive emotion, mindfulness and social connection versus controls.",
+    "anecdote": "",
+    "sources": [
+      {
+        "title": "Study 32760296",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32760296/"
+      }
+    ],
+    "alternative": "slow-paced-breathing"
+  }
+]

@@ -1,0 +1,129 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Stillwater · Breathing studio</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#193e3b;font:16px/1.55 'Segoe UI',sans-serif}main,header{width:min(1160px,92%);margin:auto}header,nav,.row,.chips,.controls,button,.brand{display:flex;align-items:center;gap:10px}header,.row{justify-content:space-between}header{height:84px}.brand{font:30px Georgia;letter-spacing:-1px}button,input,select{font:inherit;color:inherit;border:1px solid #d8deda;background:white;border-radius:40px;padding:10px 18px;font-size:15px}button,select{cursor:pointer}button{justify-content:center;font-weight:500;transition:.2s}button:hover{background:#e5efeb;border-color:#88a7a0}button.on,.primary{background:#174e48;color:white;border-color:transparent}.primary:hover,button.on:hover{background:#226359}svg{width:19px;height:19px;flex:none}.brand svg{width:42px;height:42px}nav button,.plain{border:0;background:transparent}nav .on{background:#e2eeea;color:#164740}
+.hero{background:#f6e8cf;border-radius:28px;position:relative;overflow:hidden;isolation:isolate;padding:42px 5%}.art{position:absolute;right:0;bottom:0;width:82%;height:100%;z-index:-1}.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#f6e8cf 18%,#f6e8cfe8 32%,transparent 63%);z-index:-1}
+label,.eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:#466c61}h1,h2,h3{font-family:Georgia;font-weight:400;line-height:1.13;margin:0;letter-spacing:-.035em}h1{font-size:clamp(40px,4.6vw,66px);margin:12px 0}h2{font-size:36px}h3{font-size:26px}.hero p{max-width:390px;margin:0 0 25px}.primary{padding:14px 24px;font-size:16px}.row{margin:36px 0 18px}.chips{flex-wrap:wrap;gap:8px}.chips button{padding:9px 16px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:24px 0}article{background:white;border-radius:22px;border:1px solid #e1e5df;position:relative;padding:21px;transition:.2s}article:hover{transform:translateY(-2px);box-shadow:0 7px 22px #203f3910}article .title{display:block;text-align:left;padding:0;background:none;border:0;margin:18px 0 8px;font:26px Georgia;letter-spacing:-.03em}article .title:after{content:'';position:absolute;inset:0;border-radius:22px}article .save{position:absolute;right:12px;top:12px;padding:12px;z-index:1}.saved svg{fill:#236457;color:#236457}article p{font-size:15px;color:#516661;margin:0 0 16px;min-height:46px}.badge{width:56px;height:56px;border-radius:50%;display:grid;place-items:center}.badge svg{width:32px;height:32px}.tags{display:flex;gap:6px;align-items:center;flex-wrap:wrap}.tag{background:#eef3ef;font-size:13px;padding:4px 10px;border-radius:24px}.type{font-size:13px;color:#516962;margin-left:auto;display:flex;align-items:center;gap:5px}.type svg{width:15px}footer{padding:12px 0 40px;color:#536763;font-size:14px}
+dialog{width:min(560px,95vw);border:0;border-radius:25px;padding:30px;color:inherit;background:#fcfbf7;max-height:94dvh}dialog::backdrop{background:#102e2be0}body:has(dialog[open]){overflow:hidden}dialog .row{margin:0 0 12px}dialog h2{margin-bottom:16px}details{margin:18px 0;padding:14px 0;border-block:1px solid #dae3dd}summary{cursor:pointer;font-weight:600}a{color:#175c54;margin-right:10px;font-size:14px}small{display:block;color:#53635f;margin:14px 0}.controls{flex-wrap:wrap}.center{text-align:center}.center .controls{justify-content:center}.orb{height:min(310px,40vh);display:grid;place-items:center;position:relative}.bubble{position:absolute;height:78%;aspect-ratio:1;border-radius:100%;background:radial-gradient(at 34% 22%,#def6de,#8ec8bc 75%);box-shadow:0 0 0 12px #cbe6db88,0 0 0 26px #dcece67d}.cue{z-index:1;font:26px Georgia}.time{font-variant-numeric:tabular-nums}progress{width:90%;accent-color:#347b6e;height:7px}input{max-width:220px}
+@media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}.hero:after{background:linear-gradient(90deg,#f6e8cf 12%,#f6e8cfed 40%,transparent 90%)}}
+@media(max-width:650px){header{height:70px}.brand{font-size:23px;gap:4px}.brand svg{width:32px}nav{gap:0}nav button{padding:9px;font-size:13px}nav svg{display:none}.hero{padding:25px 21px 142px}.art{height:190px;width:100%}.hero:after{background:linear-gradient(#f6e8cf 46%,transparent 76%)}.hero p{margin-bottom:14px;font-size:15px}.grid{grid-template-columns:1fr}.row{flex-wrap:wrap;margin-top:24px}h2{font-size:30px}.chips button{padding:8px 12px;font-size:14px}.chips{gap:6px}input{width:100%;max-width:none}dialog{padding:20px}article p{min-height:0}.controls{gap:6px}.primary{padding:12px 17px}}
+</style>
+<header><div class=brand><svg viewBox="0 0 46 46" fill=none stroke="#226658" stroke-width="2.5" stroke-linecap=round><path d="M10 21a13 13 0 0126 0M4 24Q12 20 22 24T42 24M7 31Q14 27 22 31T39 31M14 37Q18 35 23 37T32 38"/><circle cx="23" cy="17" r="5" fill="#e49855" stroke="none"/></svg>Stillwater</div><nav><button id=library class=on>Explore</button><button id=saved>Saved</button></nav></header>
+<main><section class=hero><svg id=lake class=art viewBox="0 0 900 360" preserveAspectRatio="xMidYMid slice" aria-hidden=true></svg>
+<div class=eyebrow>Daily practice &nbsp; · &nbsp; 3 min</div><h1>Find your calm</h1><p>Follow a gentle rhythm of five seconds in and five seconds out with slow paced breathing.</p><button class=primary id=start>Start breathing</button></section>
+<section id=browse><div class=row><h2 id=heading>How do you want to feel?</h2><input type=search placeholder="Search exercises" aria-label="Search exercises" id=query></div><div class=chips id=filters></div><div class=grid id=cards></div></section>
+<footer>Tags describe possible benefits, including personal reports. Open a practice to see the evidence. Breathe gently and stop if you feel dizzy, short of breath or anxious.</footer></main>
+<dialog id=modal aria-label="Breathing practice"></dialog>
+
+<script>
+const $=id=>document.getElementById(id), m=$('modal')
+const paths={play:'M7 4L20 12 7 20Z',save:'M6 4Q6 3 7 3H17Q18 3 18 4V21L12 17 6 21Z',Calm:'M2 9Q7 5 12 9T22 9M2 15Q7 11 12 15T22 15',Sleep:'M20 15A9 9 0 019 3 9 9 0 1020 15Z',Focus:'M12 3a9 9 0 100 18 9 9 0 000-18M12 8a4 4 0 100 8 4 4 0 000-8',Energy:'M14 2L4 14H11L10 22L20 10H13Z',Heart:'M12 21L3 12C-2 4 7 0 12 7 17 0 26 4 21 12Z',Relief:'M3 8H14A3 3 0 1011 5M2 12H19A2 2 0 1017 10M4 16H14A3 3 0 1111 19',Mood:'M12 3a9 9 0 100 18 9 9 0 000-18M8 14Q12 19 16 14M9 9v1M15 9v1',Breath:'M12 3V10M12 8L8 12M12 8L16 12M9 9Q6 3 3 14T10 18V13M15 9Q18 3 21 14T14 18V13',close:'M5 5L19 19M19 5L5 19',book:'M3 4Q8 3 12 6Q16 3 21 4V20Q16 19 12 21Q8 19 3 20ZM12 6V21'}
+const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="'+(k=='play'?'currentColor':'none')+'" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[k]+'"/></svg>'
+
+let seed=212,rnd=()=>((seed=seed*16807%2147483647)/2147483647)
+let art='<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a8d4cb"/><stop offset=".56" stop-color="#ffdda9"/><stop offset="1" stop-color="#efaa76"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#ffdfb9"/><stop offset="1" stop-color="#68aaa7"/></linearGradient><filter id="noise"><feTurbulence baseFrequency=".6" numOctaves="3" stitchTiles="stitch"/></filter></defs><path fill="url(#sky)" d="M0 0H900V360H0Z"/><circle cx="611" cy="139" r="67" fill="#fff5cd"/>'
+function ridge(pts,color,trees=0){
+ let d='M0 360',y=0
+ for(let x=0;x<=900;x+=3){let a=x/900*(pts.length-1),i=Math.floor(a);y=pts[i]+((pts[i+1]??pts[i])-pts[i])*(a-i)+Math.sin(x/13)*2+Math.sin(x/31)*4+rnd()*3;d+='L'+x+' '+y.toFixed(1)
+ if(trees&&x>700){let h=trees*(x-700)/200*(.14+rnd()**3);d+='l-'+h*.14+' 0l'+h*.14+' -'+h+'l'+h*.14+' '+h}}
+ art+='<path fill="'+color+'" d="'+d+'V360Z"/>'}
+ridge([120,140,95,153,112,163,182,128,159,97,60],'#d9a685')
+ridge([100,90,160,120,155,206,185,201,163,142,121],'#94aaa0')
+ridge([122,105,130,135,183,197,221,206,191,160,133],'#528e88',24)
+art+='<path fill="url(#water)" d="M0 223H900V360H0Z"/>'
+for(let i=0;i<240;i++){let x=rnd()*900,y=223+rnd()*140;art+='<rect x="'+x+'" y="'+y+'" width="'+rnd()*45+'" height="1.6" opacity=".45" fill="'+(Math.abs(x-600)<rnd()*90?'#fff9d2':'#ecf3df')+'"/>'}
+ridge([280,290,340,370,390,370,370,360,294,274,238,217,182],'#276963',58)
+ridge([400,400,400,400,400,400,400,400,375,346,300,283,251],'#164843',108)
+for(let [x,y,s] of [[440,79,1],[492,68,.7],[464,100,.55],[730,62,.6]])art+='<path transform="translate('+x+' '+y+') scale('+s+')" d="M-13 -5Q-4 -6 0 1Q4 -6 13 -5Q5 -4 0 4Q-5 -4 -13 -5" fill="#244d46"/>'
+$('lake').innerHTML=art+'<rect width="100%" height="100%" filter="url(#noise)" opacity=".1" style="mix-blend-mode:multiply"/>'
+
+async function loadLibrary(){
+const response=await fetch('./exercises.json')
+if(!response.ok)throw Error('Exercise library unavailable')
+return response.json()
+}
+loadLibrary().then(records=>{
+const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
+const index=id=>records.findIndex(item=>item.id===id)
+const data=records.map(r=>[escape(r.name),r.tags.join(' '),escape(r.description),escape(r.instructions),...(r.steps?r.steps.map(s=>s.seconds):[index(r.alternative)])])
+const research=records.map(r=>{
+ const el=document.createElement('article')
+ el.innerHTML='<h2>'+escape(r.name)+'</h2><small></small><div><p><b>Measured outcomes</b><br>'+escape(r.measured)+'</p><p><b>Reported experience</b><br>'+escape(r.reported)+'</p></div>'+(r.anecdote?'<p><b>Personal account</b> '+escape(r.anecdote)+'</p>':'')
+ for(const source of r.sources){
+  if(!source.url.startsWith('https://'))continue
+  const a=document.createElement('a')
+  a.href=source.url
+  a.textContent=source.title
+  el.append(a)
+ }
+ return el
+})
+const goals=['All','Calm','Sleep','Focus','Energy','Relief','Heart','Mood','Breath'],colors=['','#d5ece6','#e7e1f7','#dce9fa','#ffebbb','#f8e4d3','#f9dedb','#fceac7','#dcecef']
+let fav=[],only=false,goal='All',frame,idx
+try{fav=JSON.parse(localStorage.stillwater||'[]').map(index).filter(i=>i>=0)}catch{}
+const guided=i=>data[i].length>5
+function render(){
+ $('heading').textContent=only?'Saved exercises':'How do you want to feel?'
+ $('library').classList.toggle('on',!only);$('saved').classList.toggle('on',only)
+ $('filters').innerHTML=goals.map(g=>'<button aria-pressed="'+(g==goal)+'" class="'+(g==goal?'on':'')+'">'+(g=='All'?'':icon(g))+g+'</button>').join('')
+ ;[...$('filters').children].forEach((b,i)=>b.onclick=()=>{goal=goals[i];render()})
+ let html=''
+ data.forEach(([name,t,desc],i)=>{
+ if(only&&!fav.includes(i)||goal!='All'&&!t.includes(goal)||!(name+' '+t+' '+desc+' '+data[i][3]+' '+research[i].querySelector('h2').textContent).toLowerCase().includes($('query').value.trim().toLowerCase()))return
+ let tags=t?t.split(' '):[],k=tags[0]||'book'
+ html+='<article><button aria-label="Save '+name+'" aria-pressed="'+fav.includes(i)+'" class="save plain '+(fav.includes(i)?'saved':'')+'" onclick="save('+i+')">'+icon('save')+'</button><div class=badge style="background:'+(colors[goals.indexOf(k)]||'#eee')+'">'+icon(k)+'</div><button class=title onclick="openPractice('+i+')">'+name+'</button><p>'+desc+'</p><div class=tags>'+tags.map(x=>'<span class=tag>'+x+'</span>').join('')+'<span class=type>'+(guided(i)?icon('play')+' Guided':icon('book')+' Learn')+'</span></div></article>'
+ })
+ $('cards').innerHTML=html||'<p>No matches. Try another filter or bookmark a practice from Explore.</p>'
+}
+function save(i){fav=fav.includes(i)?fav.filter(x=>x!=i):[...fav,i];try{localStorage.stillwater=JSON.stringify(fav.map(i=>records[i].id))}catch{}render()}
+function view(v){only=v;goal='All';$('query').value='';document.querySelector('.hero').hidden=v;render()}
+$('saved').innerHTML=icon('save')+' Saved';$('saved').onclick=()=>view(true);$('library').onclick=()=>view(false);$('query').oninput=render
+$('start').innerHTML=icon('play')+' Start breathing';$('start').onclick=()=>{openPractice(index('slow-paced-breathing'));begin()};render()
+
+const labels=records.map(r=>r.steps?.map(s=>s.cue))
+let phases,seconds,voice=false
+function silence(){if(voice&&window.speechSynthesis)speechSynthesis.cancel()}
+function speak(text){if(!voice||!window.speechSynthesis)return;silence();let msg=new SpeechSynthesisUtterance(text);msg.lang='en-US';msg.rate=1; speechSynthesis.speak(msg)}
+function openPractice(i){
+ silence();cancelAnimationFrame(frame);idx=i
+ let [name,t,desc,tip,...dur]=data[i],guide=guided(i),r=research[i].cloneNode(true)
+ r.querySelector('h2').remove();r.querySelector('small').remove()
+ r.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener'})
+ phases=labels[i]||['Inhale','Exhale'];seconds=dur
+ m.innerHTML='<div class=row><span class=eyebrow>'+(guide?'Guided practice':'Learn · no timer')+'</span><button class=plain aria-label="Close" onclick="m.close()">'+icon('close')+'</button></div><h2>'+name+'</h2>'+(guide?'<b>'+dur.map((d,j)=>phases[j]+' '+d+'s').join(' · ')+'</b>':'')+'<p>'+tip+'</p><details><summary>Benefits & evidence</summary>'+r.innerHTML+'</details><small>'+(guide?'Stay comfortable. Stop and breathe normally if dizzy, breathless or anxious. Never practice while driving or in water.':'This practice calls for extra precautions, instruction or equipment. The guided option below is a different exercise.')+'</small><div class=controls>'+(guide? (records[i].rounds?records[i].rounds+' rounds · '+records[i].rounds*dur.reduce((a,b)=>a+b)+' sec':'<select aria-label="Duration" id=duration><option value=60>~1 min</option><option value=180 selected>~3 min</option><option value=300>~5 min</option><option value=600>~10 min</option></select>')+'<button class=primary onclick="begin()">'+icon('play')+' Begin session</button>':'<button class=primary onclick="openPractice('+dur[0]+')">Try '+data[dur[0]][0].toLowerCase()+'</button>')+'</div>'
+ if(!m.open)m.showModal();m.scrollTop=0
+}
+m.onclose=()=>{silence();cancelAnimationFrame(frame)}
+function begin(){
+ let cycle=seconds.reduce((a,b)=>a+b),total=records[idx].rounds?cycle*records[idx].rounds:Math.max(1,Math.round(Number($('duration').value)/cycle))*cycle
+ m.innerHTML='<div class=center><span class=eyebrow>'+data[idx][0]+'</span><div class=orb><div class=bubble id=bubble></div><div class=cue><div id=phase aria-live=polite></div><div class=time id=count></div></div></div><div class=time id=remaining></div><progress id=bar max="'+total+'"></progress><small>Keep it easy. Stop if uncomfortable.</small><div class=controls><button id=pause class=primary>Pause</button><button onclick="restartPractice()">End session</button></div><button id=voice class=plain style="margin:8px auto"></button></div>'
+ let v=$('voice')
+ function updateVoice(){v.textContent=voice?'Voice cues on':'Voice cues off';v.setAttribute('aria-pressed',voice)}
+ if(!window.speechSynthesis)v.remove();else{updateVoice();v.onclick=()=>{silence();voice=!voice;updateVoice();if(voice&&!paused)speak($('phase').textContent)}}
+ let start=performance.now(),paused=false,elapsed=0,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
+ function tick(){
+ if(paused||!m.open)return
+ elapsed=(performance.now()-start)/1000
+ if(elapsed>=total){speak("Session complete");m.innerHTML='<div class=center><h2>Session complete</h2><p>Let your breathing return to its natural rhythm.</p><div class=controls><button onclick="restartPractice()">Practice again</button><button class=primary onclick="m.close()">Done</button></div></div>';return}
+ let pos=elapsed%cycle,j=0;while(pos>=seconds[j])pos-=seconds[j++]
+ let label=phases[j],f=pos/seconds[j],amp=label=='Hold'?(j===1?1:0):label.startsWith('In')?f:1-f
+ if(records[idx].id==='cyclic-sighing')amp=[f*.8,.8+.2*f,1-f][j]
+ if(!reduce)$('bubble').style.transform='scale('+(.72+.28*amp)+')'
+ if($('phase').textContent!==label){$('phase').textContent=label;speak(label)}
+ $('count').textContent=Math.ceil(seconds[j]-pos)
+ let left=Math.ceil(total-elapsed)
+ $('remaining').textContent=Math.floor(left/60)+':'+String(left%60).padStart(2,'0')+' remaining'
+ $('bar').value=elapsed
+ frame=requestAnimationFrame(tick)
+ }
+ $('pause').onclick=()=>{paused=!paused;cancelAnimationFrame(frame);$('pause').textContent=paused?'Resume':'Pause';if(paused){silence();$('phase').textContent='Paused';$('count').textContent=''}else{start=performance.now()-elapsed*1000;tick()}}
+ tick()
+}
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&m.open&&$('pause')?.textContent==='Pause')$('pause').click()})
+
+Object.assign(window,{save,openPractice,begin,m,restartPractice:()=>openPractice(idx)})
+}).catch(error=>{
+ console.error(error)
+ $('cards').textContent='Unable to load the library. Check your connection or use a local web server.'
+ $('start').disabled=true
+})
+</script></html>
