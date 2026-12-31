@@ -8,7 +8,15 @@ Edit docs/exercises.json and reload the app. Each record has a stable id, benefi
 
 ## Privacy
 
-The app reads the library and saves favourite ids in browser storage. It has no GitHub credentials, user accounts or write API. Clearing site data removes bookmarks. The optional speech feature uses the browser speech engine. External research links open third-party sites.
+Bookmarks, session history, mood ratings and daily routine choices are stored in browser storage. Use a trusted browser profile. The optional speech feature uses the browser speech engine. External research links open third-party sites.
 
-The app and library are public at https://srigururam.github.io/stillwater/.
+The public app is at https://srigururam.github.io/stillwater/. Never commit personal progress or credentials here.
 
+## Optional private sync
+
+1. Use a separate private repository named stillwater-progress in your personal account. Initialize it with a README.
+2. Create a fine-grained GitHub token for that repository only, with Contents read and write. Choose a short expiry. Do not use a classic or account-wide token.
+3. In Progress, choose GitHub sync. Enter the token directly in the app on each device. The token is held in memory until disconnect or reload.
+4. While connected, new sessions, ratings and routine edits trigger sync. Use Sync now to pull changes from another device. Bookmarks remain local.
+
+Sync merges unique sessions and keeps the latest edit to each routine slot. The private repository stores plain JSON in progress.json, including previous versions in Git history. Clearing browser storage does not erase remote history. Do not share the private repo. The GitHub Contents API is intended here for small personal histories under 1 MB.

@@ -6,15 +6,22 @@ label,.eyebrow{font-size:12px;font-weight:700;text-transform:uppercase;letter-sp
 dialog{width:min(560px,95vw);border:0;border-radius:25px;padding:30px;color:inherit;background:#fcfbf7;max-height:94dvh}dialog::backdrop{background:#102e2be0}body:has(dialog[open]){overflow:hidden}dialog .row{margin:0 0 12px}dialog h2{margin-bottom:16px}details{margin:18px 0;padding:14px 0;border-block:1px solid #dae3dd}summary{cursor:pointer;font-weight:600}a{color:#175c54;margin-right:10px;font-size:14px}small{display:block;color:#53635f;margin:14px 0}.controls{flex-wrap:wrap}.center{text-align:center}.center .controls{justify-content:center}.orb{height:min(310px,40vh);display:grid;place-items:center;position:relative}.bubble{position:absolute;height:78%;aspect-ratio:1;border-radius:100%;background:radial-gradient(at 34% 22%,#def6de,#8ec8bc 75%);box-shadow:0 0 0 12px #cbe6db88,0 0 0 26px #dcece67d}.cue{z-index:1;font:26px Georgia}.time{font-variant-numeric:tabular-nums}progress{width:90%;accent-color:#347b6e;height:7px}input{max-width:220px}
 @media(max-width:980px){.grid{grid-template-columns:repeat(2,1fr)}.hero:after{background:linear-gradient(90deg,#f6e8cf 12%,#f6e8cfed 40%,transparent 90%)}}
 @media(max-width:650px){header{height:70px}.brand{font-size:23px;gap:4px}.brand svg{width:32px}nav{gap:0}nav button{padding:9px;font-size:13px}nav svg{display:none}.hero{padding:25px 21px 142px}.art{height:190px;width:100%}.hero:after{background:linear-gradient(#f6e8cf 46%,transparent 76%)}.hero p{margin-bottom:14px;font-size:15px}.grid{grid-template-columns:1fr}.row{flex-wrap:wrap;margin-top:24px}h2{font-size:30px}.chips button{padding:8px 12px;font-size:14px}.chips{gap:6px}input{width:100%;max-width:none}dialog{padding:20px}article p{min-height:0}.controls{gap:6px}.primary{padding:12px 17px}}
+
+.chart{display:grid;grid-template-columns:repeat(7,1fr);align-items:end;gap:6px;text-align:center;font-size:14px;margin:18px 0}
+.slot{display:grid;grid-template-columns:85px minmax(0,1fr) 44px;gap:6px;align-items:center;margin:8px 0;font-size:14px}
+.slot select{width:100%;padding:9px}
+[hidden]{display:none!important}
+@media(max-width:480px){nav button{padding:7px 6px;font-size:12px}.brand{font-size:19px}.brand svg{width:25px}.slot{grid-template-columns:68px minmax(0,1fr) 36px;font-size:13px}.slot select{font-size:13px}}
 </style>
-<header><div class=brand><svg viewBox="0 0 46 46" fill=none stroke="#226658" stroke-width="2.5" stroke-linecap=round><path d="M10 21a13 13 0 0126 0M4 24Q12 20 22 24T42 24M7 31Q14 27 22 31T39 31M14 37Q18 35 23 37T32 38"/><circle cx="23" cy="17" r="5" fill="#e49855" stroke="none"/></svg>Stillwater</div><nav><button id=library class=on>Explore</button><button id=saved>Saved</button></nav></header>
+<header><div class=brand><svg viewBox="0 0 46 46" fill=none stroke="#226658" stroke-width="2.5" stroke-linecap=round><path d="M10 21a13 13 0 0126 0M4 24Q12 20 22 24T42 24M7 31Q14 27 22 31T39 31M14 37Q18 35 23 37T32 38"/><circle cx="23" cy="17" r="5" fill="#e49855" stroke="none"/></svg>Stillwater</div><nav><button id=library class=on>Explore</button><button id=saved>Saved</button><button id=progress>Progress</button></nav></header>
 <main><section class=hero><svg id=lake class=art viewBox="0 0 900 360" preserveAspectRatio="xMidYMid slice" aria-hidden=true></svg>
 <div class=eyebrow>Daily practice &nbsp; · &nbsp; 3 min</div><h1>Find your calm</h1><p>Follow a gentle rhythm of five seconds in and five seconds out with slow paced breathing.</p><button class=primary id=start>Start breathing</button></section>
 <section id=browse><div class=row><h2 id=heading>How do you want to feel?</h2><input type=search placeholder="Search exercises" aria-label="Search exercises" id=query></div><div class=chips id=filters></div><div class=grid id=cards></div></section>
 <footer>Tags describe possible benefits, including personal reports. Open a practice to see the evidence. Breathe gently and stop if you feel dizzy, short of breath or anxious.</footer></main>
 <dialog id=modal aria-label="Breathing practice"></dialog>
 
-<script>
+<script type=module>
+import {setupProgress} from "./progress.js"
 const $=id=>document.getElementById(id), m=$('modal')
 const paths={play:'M7 4L20 12 7 20Z',save:'M6 4Q6 3 7 3H17Q18 3 18 4V21L12 17 6 21Z',Calm:'M2 9Q7 5 12 9T22 9M2 15Q7 11 12 15T22 15',Sleep:'M20 15A9 9 0 019 3 9 9 0 1020 15Z',Focus:'M12 3a9 9 0 100 18 9 9 0 000-18M12 8a4 4 0 100 8 4 4 0 000-8',Energy:'M14 2L4 14H11L10 22L20 10H13Z',Heart:'M12 21L3 12C-2 4 7 0 12 7 17 0 26 4 21 12Z',Relief:'M3 8H14A3 3 0 1011 5M2 12H19A2 2 0 1017 10M4 16H14A3 3 0 1111 19',Mood:'M12 3a9 9 0 100 18 9 9 0 000-18M8 14Q12 19 16 14M9 9v1M15 9v1',Breath:'M12 3V10M12 8L8 12M12 8L16 12M9 9Q6 3 3 14T10 18V13M15 9Q18 3 21 14T14 18V13',close:'M5 5L19 19M19 5L5 19',book:'M3 4Q8 3 12 6Q16 3 21 4V20Q16 19 12 21Q8 19 3 20ZM12 6V21'}
 const icon=k=>'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" fill="'+(k=='play'?'currentColor':'none')+'" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="'+paths[k]+'"/></svg>'
@@ -89,11 +96,13 @@ function openPractice(i){
  r.querySelector('h2').remove();r.querySelector('small').remove()
  r.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener'})
  phases=labels[i]||['Inhale','Exhale'];seconds=dur
- m.innerHTML='<div class=row><span class=eyebrow>'+(guide?'Guided practice':'Learn · no timer')+'</span><button class=plain aria-label="Close" onclick="m.close()">'+icon('close')+'</button></div><h2>'+name+'</h2>'+(guide?'<b>'+dur.map((d,j)=>phases[j]+' '+d+'s').join(' · ')+'</b>':'')+'<p>'+tip+'</p><details><summary>Benefits & evidence</summary>'+r.innerHTML+'</details><small>'+(guide?'Stay comfortable. Stop and breathe normally if dizzy, breathless or anxious. Never practice while driving or in water.':'This practice calls for extra precautions, instruction or equipment. The guided option below is a different exercise.')+'</small><div class=controls>'+(guide? (records[i].rounds?records[i].rounds+' rounds · '+records[i].rounds*dur.reduce((a,b)=>a+b)+' sec':'<select aria-label="Duration" id=duration><option value=60>~1 min</option><option value=180 selected>~3 min</option><option value=300>~5 min</option><option value=600>~10 min</option></select>')+'<button class=primary onclick="begin()">'+icon('play')+' Begin session</button>':'<button class=primary onclick="openPractice('+dur[0]+')">Try '+data[dur[0]][0].toLowerCase()+'</button>')+'</div>'
+ m.innerHTML='<div class=row><span class=eyebrow>'+(guide?'Guided practice':'Learn · no timer')+'</span><button class=plain aria-label="Close" onclick="document.getElementById(&quot;modal&quot;).close()">'+icon('close')+'</button></div><h2>'+name+'</h2>'+(guide?'<b>'+dur.map((d,j)=>phases[j]+' '+d+'s').join(' · ')+'</b>':'')+'<p>'+tip+'</p><details><summary>Benefits & evidence</summary>'+r.innerHTML+'</details><small>'+(guide?'Stay comfortable. Stop and breathe normally if dizzy, breathless or anxious. Never practice while driving or in water.':'This practice calls for extra precautions, instruction or equipment. The guided option below is a different exercise.')+'</small><div class=controls>'+(guide? (records[i].rounds?records[i].rounds+' rounds · '+records[i].rounds*dur.reduce((a,b)=>a+b)+' sec':'<select aria-label="Duration" id=duration><option value=60>~1 min</option><option value=180 selected>~3 min</option><option value=300>~5 min</option><option value=600>~10 min</option></select>')+'<button class=primary onclick="begin()">'+icon('play')+' Begin session</button>':'<button class=primary onclick="openPractice('+dur[0]+')">Try '+data[dur[0]][0].toLowerCase()+'</button>')+'</div>'
+ if(guide)m.querySelector('.controls').insertAdjacentHTML('beforebegin',moodMenu('beforeMood','Mood before'))
  if(!m.open)m.showModal();m.scrollTop=0
 }
 m.onclose=()=>{silence();cancelAnimationFrame(frame)}
 function begin(){
+ const initialMood=$('beforeMood')?.value||''
  let cycle=seconds.reduce((a,b)=>a+b),total=records[idx].rounds?cycle*records[idx].rounds:Math.max(1,Math.round(Number($('duration').value)/cycle))*cycle
  m.innerHTML='<div class=center><span class=eyebrow>'+data[idx][0]+'</span><div class=orb><div class=bubble id=bubble></div><div class=cue><div id=phase aria-live=polite></div><div class=time id=count></div></div></div><div class=time id=remaining></div><progress id=bar max="'+total+'"></progress><small>Keep it easy. Stop if uncomfortable.</small><div class=controls><button id=pause class=primary>Pause</button><button onclick="restartPractice()">End session</button></div><button id=voice class=plain style="margin:8px auto"></button></div>'
  let v=$('voice')
@@ -103,7 +112,7 @@ function begin(){
  function tick(){
  if(paused||!m.open)return
  elapsed=(performance.now()-start)/1000
- if(elapsed>=total){speak("Session complete");m.innerHTML='<div class=center><h2>Session complete</h2><p>Let your breathing return to its natural rhythm.</p><div class=controls><button onclick="restartPractice()">Practice again</button><button class=primary onclick="m.close()">Done</button></div></div>';return}
+ if(elapsed>=total){speak("Session complete");m.innerHTML='<div class=center><h2>Session complete</h2><p>Let your breathing return to its natural rhythm.</p>'+moodMenu('afterMood','Mood after')+'<div class=controls><button onclick="restartPractice()">Practice again</button><button class=primary onclick="document.getElementById(&quot;modal&quot;).close()">Done</button></div></div>';complete(total,initialMood);return}
  let pos=elapsed%cycle,j=0;while(pos>=seconds[j])pos-=seconds[j++]
  let label=phases[j],f=pos/seconds[j],amp=label=='Hold'?(j===1?1:0):label.startsWith('In')?f:1-f
  if(records[idx].id==='cyclic-sighing')amp=[f*.8,.8+.2*f,1-f][j]
@@ -120,6 +129,7 @@ function begin(){
 }
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&m.open&&$('pause')?.textContent==='Pause')$('pause').click()})
 
+const {complete,moodMenu}=setupProgress({$,m,records,openPractice,escape,index,icon,guided,getIndex:()=>idx})
 Object.assign(window,{save,openPractice,begin,m,restartPractice:()=>openPractice(idx)})
 }).catch(error=>{
  console.error(error)
