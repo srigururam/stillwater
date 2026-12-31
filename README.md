@@ -4,7 +4,7 @@ A guided breathing library. Serve the docs folder with any static web server. Fo
 
 ## Editing the library
 
-Edit docs/exercises.json and reload the app. Each record has a stable id, benefit tags, instructions, measured and reported outcomes, optional personal accounts and sources. Guided entries contain steps with cues and durations in seconds. A rounds value fixes the session length. Other entries link to a guided alternative by id. Keep ids stable across edits so bookmarks continue to work.
+Edit docs/exercises.json and reload the app. Each record has a stable id, benefit tags, instructions, measured and reported outcomes, optional personal accounts and sources. Guided entries contain steps with cues and durations in seconds. A rounds value fixes the session length. Multi-stage practices use plan.stages. Positive durations advance on a timer. A duration of zero waits for the user or instructor. Companion sessions rely on external guidance or prescribed equipment. Keep ids stable across edits so bookmarks continue to work.
 
 ## Privacy
 

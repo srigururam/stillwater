@@ -12,6 +12,7 @@ dialog{width:min(560px,95vw);border:0;border-radius:25px;padding:30px;color:inhe
 .slot select{width:100%;padding:9px}
 [hidden]{display:none!important}
 @media(max-width:480px){nav button{padding:7px 6px;font-size:12px}.brand{font-size:19px}.brand svg{width:25px}.slot{grid-template-columns:68px minmax(0,1fr) 36px;font-size:13px}.slot select{font-size:13px}}
+.caution{background:#f9eacf;border-radius:12px;padding:14px;font-size:15px}#instruction{max-width:390px;margin:auto}#phase{font-variant-numeric:tabular-nums}
 </style>
 <header><div class=brand><svg viewBox="0 0 46 46" fill=none stroke="#226658" stroke-width="2.5" stroke-linecap=round><path d="M10 21a13 13 0 0126 0M4 24Q12 20 22 24T42 24M7 31Q14 27 22 31T39 31M14 37Q18 35 23 37T32 38"/><circle cx="23" cy="17" r="5" fill="#e49855" stroke="none"/></svg>Stillwater</div><nav><button id=library class=on>Explore</button><button id=saved>Saved</button><button id=progress>Progress</button></nav></header>
 <main><section class=hero><svg id=lake class=art viewBox="0 0 900 360" preserveAspectRatio="xMidYMid slice" aria-hidden=true></svg>
@@ -44,14 +45,14 @@ for(let [x,y,s] of [[440,79,1],[492,68,.7],[464,100,.55],[730,62,.6]])art+='<pat
 $('lake').innerHTML=art+'<rect width="100%" height="100%" filter="url(#noise)" opacity=".1" style="mix-blend-mode:multiply"/>'
 
 async function loadLibrary(){
-const response=await fetch('./exercises.json')
+const response=await fetch('./exercises.json?v=2')
 if(!response.ok)throw Error('Exercise library unavailable')
 return response.json()
 }
 loadLibrary().then(records=>{
 const escape=value=>String(value).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
 const index=id=>records.findIndex(item=>item.id===id)
-const data=records.map(r=>[escape(r.name),r.tags.join(' '),escape(r.description),escape(r.instructions),...(r.steps?r.steps.map(s=>s.seconds):[index(r.alternative)])])
+const data=records.map(r=>[escape(r.name),r.tags.join(' '),escape(r.description),escape(r.instructions),...(r.steps?.map(s=>s.seconds)??[])])
 const research=records.map(r=>{
  const el=document.createElement('article')
  el.innerHTML='<h2>'+escape(r.name)+'</h2><small></small><div><p><b>Measured outcomes</b><br>'+escape(r.measured)+'</p><p><b>Reported experience</b><br>'+escape(r.reported)+'</p></div>'+(r.anecdote?'<p><b>Personal account</b> '+escape(r.anecdote)+'</p>':'')
@@ -67,7 +68,7 @@ const research=records.map(r=>{
 const goals=['All','Calm','Sleep','Focus','Energy','Relief','Heart','Mood','Breath'],colors=['','#d5ece6','#e7e1f7','#dce9fa','#ffebbb','#f8e4d3','#f9dedb','#fceac7','#dcecef']
 let fav=[],only=false,goal='All',frame,idx
 try{fav=JSON.parse(localStorage.stillwater||'[]').map(index).filter(i=>i>=0)}catch{}
-const guided=i=>data[i].length>5
+const guided=i=>!!(records[i].steps||records[i].plan)
 function render(){
  $('heading').textContent=only?'Saved exercises':'How do you want to feel?'
  $('library').classList.toggle('on',!only);$('saved').classList.toggle('on',only)
@@ -77,7 +78,7 @@ function render(){
  data.forEach(([name,t,desc],i)=>{
  if(only&&!fav.includes(i)||goal!='All'&&!t.includes(goal)||!(name+' '+t+' '+desc+' '+data[i][3]+' '+research[i].querySelector('h2').textContent).toLowerCase().includes($('query').value.trim().toLowerCase()))return
  let tags=t?t.split(' '):[],k=tags[0]||'book'
- html+='<article><button aria-label="Save '+name+'" aria-pressed="'+fav.includes(i)+'" class="save plain '+(fav.includes(i)?'saved':'')+'" onclick="save('+i+')">'+icon('save')+'</button><div class=badge style="background:'+(colors[goals.indexOf(k)]||'#eee')+'">'+icon(k)+'</div><button class=title onclick="openPractice('+i+')">'+name+'</button><p>'+desc+'</p><div class=tags>'+tags.map(x=>'<span class=tag>'+x+'</span>').join('')+'<span class=type>'+(guided(i)?icon('play')+' Guided':icon('book')+' Learn')+'</span></div></article>'
+ html+='<article><button aria-label="Save '+name+'" aria-pressed="'+fav.includes(i)+'" class="save plain '+(fav.includes(i)?'saved':'')+'" onclick="save('+i+')">'+icon('save')+'</button><div class=badge style="background:'+(colors[goals.indexOf(k)]||'#eee')+'">'+icon(k)+'</div><button class=title onclick="openPractice('+i+')">'+name+'</button><p>'+desc+'</p><div class=tags>'+tags.map(x=>'<span class=tag>'+x+'</span>').join('')+'<span class=type>'+(guided(i)?icon('play')+(records[i].plan?.kind.includes('companion')?' Companion':' Guided'):icon('book')+' Learn')+'</span></div></article>'
  })
  $('cards').innerHTML=html||'<p>No matches. Try another filter or bookmark a practice from Explore.</p>'
 }
@@ -90,6 +91,71 @@ const labels=records.map(r=>r.steps?.map(s=>s.cue))
 let phases,seconds,voice=false
 function silence(){if(voice&&window.speechSynthesis)speechSynthesis.cancel()}
 function speak(text){if(!voice||!window.speechSynthesis)return;silence();let msg=new SpeechSynthesisUtterance(text);msg.lang='en-US';msg.rate=1; speechSynthesis.speak(msg)}
+function showPlan(plan,tip,evidence){
+ const timed=plan.stages.every(s=>s.seconds)
+ const length=plan.stages.reduce((n,s)=>n+s.seconds,0)
+ m.querySelector('.eyebrow').textContent=plan.kind
+ const preview=plan.stages.map(s=>s.cue.replace(/Pulse .*/,'Pulse')).filter((v,i,a)=>a.indexOf(v)===i)
+ m.insertAdjacentHTML('beforeend','<b>'+(timed?length+' seconds':'Self-paced')+' · '+preview.map(escape).join(' / ')+'</b><p>'+tip+'</p><aside class=caution>'+escape(plan.caution)+'</aside><small>Stay seated or lying down, away from water. Never practice while driving. Stop if dizzy, tingly, anxious or short of breath.</small><details>'+evidence+'</details>'+moodMenu('beforeMood','Mood before')+'<button id=launch class=primary>'+icon('play')+(timed?'Begin practice':'Start companion')+'</button>')
+ $('launch').onclick=()=>runPlan(plan)
+ if(!m.open)m.showModal()
+ m.scrollTop=0
+}
+function runPlan(plan){
+ const mood=$('beforeMood').value
+ let j=0,paused=false,spent=0,previous=performance.now(),elapsed=0
+ const list=plan.stages
+ m.innerHTML='<div class=center><span class=eyebrow>'+data[idx][0]+'</span><div class=orb style="height:min(235px,31vh)"><div class=bubble id=bubble></div><div class=cue style="font-size:22px"><div id=phase aria-live=polite></div><div class=time id=count></div></div></div><div id=instruction style="min-height:5em"></div><small id=position></small><progress id=bar max="'+list.length+'"></progress><small>Stop if uncomfortable. Breathe normally.</small><div class=controls><button id=pause>Pause</button><button class=primary id=next>Next</button><button id=end>End session</button></div><button id=voice class=plain style="margin:8px auto"></button></div>'
+ m.scrollTop=0
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
+ function cue(){
+  const s=list[j]
+  $('phase').textContent=s.cue
+  $('instruction').textContent=s.note
+  $('position').textContent='Step '+(j+1)+' of '+list.length+(s.seconds?'':' · Continue when ready')
+  $('next').hidden=!!s.seconds
+  $('next').textContent=j===list.length-1?'Finish':'Next'
+  $('count').textContent=''
+  speak(s.seconds&&s.seconds<9?s.cue:s.note)
+ }
+ const v=$('voice')
+ function voiceLabel(){v.textContent=voice?'Voice cues on':'Voice cues off';v.setAttribute('aria-pressed',voice)}
+ if(!window.speechSynthesis)v.remove()
+ else{voiceLabel();v.onclick=()=>{silence();voice=!voice;voiceLabel();if(!paused)speak(list[j].cue)}}
+ function advance(){
+  spent=0
+  if(++j<list.length){cue();return}
+  cancelAnimationFrame(frame)
+  speak('Session complete')
+  m.innerHTML='<div class=center><h2>Session complete</h2><p>Take your time returning to normal activity.</p>'+moodMenu('afterMood','Mood after')+'<div class=controls><button class=primary id=done>Done</button></div></div>'
+  $('done').onclick=()=>m.close()
+  complete(Math.round(elapsed),mood)
+ }
+ function tick(){
+  if(paused||!m.open||j>=list.length)return
+  const now=performance.now(),delta=(now-previous)/1000
+  previous=now
+  if(delta>3){$('pause').click();return}
+  elapsed+=delta;spent+=delta
+  const s=list[j],f=s.seconds?Math.min(1,spent/s.seconds):0
+  $('bar').value=j+f
+  $('count').textContent=s.seconds?Math.ceil(s.seconds-spent):''
+  let size=s.cue==='Inhale'?f:s.cue==='Exhale'?1-f:s.cue.startsWith('Pulse')?Math.abs(1-Math.min(2,f*4)):s.cue==='Pause'?1:.6
+  if(!reduce)$('bubble').style.transform='scale('+(.76+.24*size)+')'
+  if(f===1)advance()
+  if(j<list.length)frame=requestAnimationFrame(tick)
+ }
+ $('pause').onclick=()=>{
+  paused=!paused;cancelAnimationFrame(frame);silence()
+  $('pause').textContent=paused?'Resume':'Pause'
+  $('next').disabled=paused
+  if(paused){$('phase').textContent='Paused';$('count').textContent='';$('instruction').textContent='Breathe normally. Resume only when comfortable.'}
+  else{previous=performance.now();$('phase').textContent=list[j].cue;$('instruction').textContent=list[j].note;tick()}
+ }
+ $('next').onclick=()=>{if(!paused&&!list[j].seconds)advance()}
+ $('end').onclick=()=>openPractice(idx)
+ cue();tick()
+}
 function openPractice(i){
  silence();cancelAnimationFrame(frame);idx=i
  let [name,t,desc,tip,...dur]=data[i],guide=guided(i),r=research[i].cloneNode(true)
@@ -98,15 +164,11 @@ function openPractice(i){
  phases=labels[i]||['Inhale','Exhale'];seconds=dur
  m.innerHTML='<div class=row><span class=eyebrow>'+(guide?'Guided practice':'Learn · no timer')+'</span><button class=plain aria-label="Close" onclick="document.getElementById(&quot;modal&quot;).close()">'+icon('close')+'</button></div><h2>'+name+'</h2>'
  const evidence='<summary>Benefits &amp; evidence</summary>'+r.innerHTML
+ if(records[i].plan)return showPlan(records[i].plan,tip,evidence)
  if(guide){
   m.innerHTML+='<b>'+dur.map((d,j)=>phases[j]+' '+d+'s').join(' · ')+'</b>'+'<p>'+tip+'</p><details>'+evidence+'</details><small>Stay comfortable. Stop and breathe normally if dizzy, breathless or anxious. Never practice while driving or in water.</small>'
   const durationOptions=(records[i].rounds?records[i].rounds+' rounds · '+records[i].rounds*dur.reduce((a,b)=>a+b)+' sec':'<select aria-label="Duration" id=duration><option value=60>~1 min</option><option value=180 selected>~3 min</option><option value=300>~5 min</option><option value=600>~10 min</option></select>')
   m.innerHTML+='<div class=controls>'+durationOptions+'<button class=primary onclick="begin()">'+icon('play')+' Begin session</button></div>'
- }else{
-  const other=dur[0]
-  m.innerHTML+='<p>'+tip+'</p><details open>'+evidence+'</details>'+
-   '<details><summary>Explore a different guided exercise</summary><p>'+data[other][2]+'</p><button onclick="openPractice('+other+')">View '+data[other][0]+'</button></details>'+
-   '<button class=primary onclick="this.closest(&quot;dialog&quot;).close()">Back to exercises</button>'
  }
  if(guide)m.querySelector('.controls').insertAdjacentHTML('beforebegin',moodMenu('beforeMood','Mood before'))
  if(!m.open)m.showModal();m.scrollTop=0

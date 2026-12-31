@@ -352,7 +352,7 @@
       "Energy",
       "Focus"
     ],
-    "description": "Explore the evidence on alertness and vigor.",
+    "description": "Kapalabhati · five spaced exhalations followed by rest.",
     "instructions": "In Kapalabhati, the abdominal muscles contract for a short, active exhale and relax so air flows back in naturally. Blood pressure can rise during practice. Learn the technique with a qualified instructor.",
     "measured": "Heart rate and blood pressure can rise during Kapalabhati. In a 30-person study of rapid yoga breathing, attention scores and diastolic pressure rose afterward.",
     "reported": "Participants reported more mental energy and less negative mood after the rapid session. No evidence here of all-day energy.",
@@ -365,9 +365,58 @@
       {
         "title": "Study 39444672",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39444672/"
+      },
+      {
+        "title": "Practice guidance",
+        "url": "https://yoga.ayush.gov.in/uploads/assets/cyp/CYP_Book_English_2026.pdf#page=55"
       }
     ],
-    "alternative": "belly-breathing"
+    "plan": {
+      "kind": "Short practice",
+      "caution": "Skip if pregnant or if you have high blood pressure, heart disease, seizures, vertigo, hernia, recent surgery or a history of fainting. If unsure, ask a clinician first.",
+      "stages": [
+        {
+          "cue": "Settle",
+          "note": "Sit upright with support. Relax your shoulders and breathe naturally.",
+          "seconds": 10
+        },
+        {
+          "cue": "Prepare",
+          "note": "Relax your belly. Each pulse is one short nasal exhale followed by a passive inhale.",
+          "seconds": 10
+        },
+        {
+          "cue": "Pulse 1",
+          "note": "Briefly draw the lower belly in to exhale through the nose. Release immediately and let air return.",
+          "seconds": 3
+        },
+        {
+          "cue": "Pulse 2",
+          "note": "Briefly draw the lower belly in to exhale through the nose. Release immediately and let air return.",
+          "seconds": 3
+        },
+        {
+          "cue": "Pulse 3",
+          "note": "Briefly draw the lower belly in to exhale through the nose. Release immediately and let air return.",
+          "seconds": 3
+        },
+        {
+          "cue": "Pulse 4",
+          "note": "Briefly draw the lower belly in to exhale through the nose. Release immediately and let air return.",
+          "seconds": 3
+        },
+        {
+          "cue": "Pulse 5",
+          "note": "Briefly draw the lower belly in to exhale through the nose. Release immediately and let air return.",
+          "seconds": 3
+        },
+        {
+          "cue": "Recover",
+          "note": "Release all effort. Let breathing return to its natural rhythm.",
+          "seconds": 25
+        }
+      ]
+    }
   },
   {
     "id": "bellows-breathing",
@@ -375,7 +424,7 @@
     "tags": [
       "Energy"
     ],
-    "description": "Learn about the activating effects of Bhastrika.",
+    "description": "Bhastrika · five slow bellows cycles followed by rest.",
     "instructions": "Both phases are forceful. Evidence for better energy is limited and pressure can rise.",
     "measured": "Pulse and diastolic pressure rose during one protocol. A separate study found fewer premature responses on a reaction task.",
     "reported": "Better impulse control on one task does not tell us whether people felt alert or less tired.",
@@ -388,9 +437,83 @@
       {
         "title": "Study 24422341",
         "url": "https://pubmed.ncbi.nlm.nih.gov/24422341/"
+      },
+      {
+        "title": "Practice guidance",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4252616/"
       }
     ],
-    "alternative": "humming-breath"
+    "plan": {
+      "kind": "Short practice",
+      "caution": "Skip if pregnant or if you have high blood pressure, heart disease, seizures, vertigo, hernia, recent surgery or a history of fainting. If unsure, ask a clinician first.",
+      "stages": [
+        {
+          "cue": "Settle",
+          "note": "Sit upright with support. Relax your shoulders and breathe naturally.",
+          "seconds": 10
+        },
+        {
+          "cue": "Prepare",
+          "note": "Use an active but gentle breath in both directions. Stay well below full effort.",
+          "seconds": 10
+        },
+        {
+          "cue": "Inhale",
+          "note": "Draw air in through the nose. Keep your shoulders still. Cycle 1 of 5.",
+          "seconds": 2
+        },
+        {
+          "cue": "Exhale",
+          "note": "Breathe out actively through the nose without straining. Cycle 1 of 5.",
+          "seconds": 2
+        },
+        {
+          "cue": "Inhale",
+          "note": "Draw air in through the nose. Keep your shoulders still. Cycle 2 of 5.",
+          "seconds": 2
+        },
+        {
+          "cue": "Exhale",
+          "note": "Breathe out actively through the nose without straining. Cycle 2 of 5.",
+          "seconds": 2
+        },
+        {
+          "cue": "Inhale",
+          "note": "Draw air in through the nose. Keep your shoulders still. Cycle 3 of 5.",
+          "seconds": 2
+        },
+        {
+          "cue": "Exhale",
+          "note": "Breathe out actively through the nose without straining. Cycle 3 of 5.",
+          "seconds": 2
+        },
+        {
+          "cue": "Inhale",
+          "note": "Draw air in through the nose. Keep your shoulders still. Cycle 4 of 5.",
+          "seconds": 2
+        },
+        {
+          "cue": "Exhale",
+          "note": "Breathe out actively through the nose without straining. Cycle 4 of 5.",
+          "seconds": 2
+        },
+        {
+          "cue": "Inhale",
+          "note": "Draw air in through the nose. Keep your shoulders still. Cycle 5 of 5.",
+          "seconds": 2
+        },
+        {
+          "cue": "Exhale",
+          "note": "Breathe out actively through the nose without straining. Cycle 5 of 5.",
+          "seconds": 2
+        },
+        {
+          "cue": "Recover",
+          "note": "Release all effort. Let breathing return to its natural rhythm.",
+          "seconds": 25
+        }
+      ]
+    }
   },
   {
     "id": "fast-breathing-with-holds",
@@ -398,7 +521,7 @@
     "tags": [
       "Energy"
     ],
-    "description": "Explore why some people report a burst of energy.",
+    "description": "Follow a supervised session with separate recovery cues.",
     "instructions": "Wim Hof–style sessions can cause dizziness and fainting. Never practice in water, standing or driving.",
     "measured": "Overbreathing can lower carbon dioxide and cause tingling or lightheadedness. These sensations are unreliable indicators of benefit.",
     "reported": "In 200 young adults, three weeks of intensive practice did not outperform a gentler breathing comparison on stress, anxiety or sleep impairment.",
@@ -415,9 +538,38 @@
       {
         "title": "Personal account",
         "url": "https://www.reddit.com/r/wimhof/comments/1em8wo3"
+      },
+      {
+        "title": "Practice guidance",
+        "url": "https://www.wimhofmethod.com/faq"
       }
     ],
-    "alternative": "belly-breathing"
+    "plan": {
+      "kind": "Instructor companion",
+      "caution": "Skip if pregnant or if you have high blood pressure, heart disease, seizures, vertigo, hernia, recent surgery or a history of fainting. If unsure, ask a clinician first. Use only with a trained instructor physically present. Never practice alone.",
+      "stages": [
+        {
+          "cue": "Check in",
+          "note": "Lie down on dry ground away from water. Agree on a stop signal with your instructor. Continue only when they are ready.",
+          "seconds": 0
+        },
+        {
+          "cue": "Breathing",
+          "note": "Follow your instructor’s breathing cues. They set the pace and the end of this phase. Keep the app hands-free until the round ends.",
+          "seconds": 0
+        },
+        {
+          "cue": "Recovery",
+          "note": "After the instructor-led round, breathe normally. Stay lying down until fully comfortable. Do not repeat the round to chase a longer hold.",
+          "seconds": 0
+        },
+        {
+          "cue": "Recover",
+          "note": "Release all effort. Let breathing return to its natural rhythm.",
+          "seconds": 25
+        }
+      ]
+    }
   },
   {
     "id": "circular-breathwork",
@@ -425,7 +577,7 @@
     "tags": [
       "Mood"
     ],
-    "description": "Understand intense experiences and their limits.",
+    "description": "Explore a continuous rhythm without rapid or deep breathing.",
     "instructions": "Conscious connected or Holotropic sessions can cause altered awareness.",
     "measured": "A session study linked lower exhaled carbon dioxide to stronger altered states. This association cannot establish a treatment effect.",
     "reported": "Some participants reported a changed sense of self. An intense experience does not establish lasting emotional recovery.",
@@ -438,15 +590,94 @@
       {
         "title": "Study 37923236",
         "url": "https://pubmed.ncbi.nlm.nih.gov/37923236/"
+      },
+      {
+        "title": "Practice guidance",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37923236/"
       }
     ],
-    "alternative": "cyclic-sighing"
+    "plan": {
+      "kind": "Gentle practice",
+      "caution": "This short connected-breath exercise omits intensive hyperventilation. Avoid forcing the transitions or increasing breath volume.",
+      "stages": [
+        {
+          "cue": "Settle",
+          "note": "Sit upright with support. Relax your shoulders and breathe naturally.",
+          "seconds": 10
+        },
+        {
+          "cue": "Inhale",
+          "note": "Take a quiet, ordinary-sized breath. Flow straight into the exhale.",
+          "seconds": 3
+        },
+        {
+          "cue": "Exhale",
+          "note": "Let air out softly and flow directly into the next inhale.",
+          "seconds": 3
+        },
+        {
+          "cue": "Inhale",
+          "note": "Take a quiet, ordinary-sized breath. Flow straight into the exhale.",
+          "seconds": 3
+        },
+        {
+          "cue": "Exhale",
+          "note": "Let air out softly and flow directly into the next inhale.",
+          "seconds": 3
+        },
+        {
+          "cue": "Inhale",
+          "note": "Take a quiet, ordinary-sized breath. Flow straight into the exhale.",
+          "seconds": 3
+        },
+        {
+          "cue": "Exhale",
+          "note": "Let air out softly and flow directly into the next inhale.",
+          "seconds": 3
+        },
+        {
+          "cue": "Inhale",
+          "note": "Take a quiet, ordinary-sized breath. Flow straight into the exhale.",
+          "seconds": 3
+        },
+        {
+          "cue": "Exhale",
+          "note": "Let air out softly and flow directly into the next inhale.",
+          "seconds": 3
+        },
+        {
+          "cue": "Inhale",
+          "note": "Take a quiet, ordinary-sized breath. Flow straight into the exhale.",
+          "seconds": 3
+        },
+        {
+          "cue": "Exhale",
+          "note": "Let air out softly and flow directly into the next inhale.",
+          "seconds": 3
+        },
+        {
+          "cue": "Inhale",
+          "note": "Take a quiet, ordinary-sized breath. Flow straight into the exhale.",
+          "seconds": 3
+        },
+        {
+          "cue": "Exhale",
+          "note": "Let air out softly and flow directly into the next inhale.",
+          "seconds": 3
+        },
+        {
+          "cue": "Recover",
+          "note": "Release all effort. Let breathing return to its natural rhythm.",
+          "seconds": 25
+        }
+      ]
+    }
   },
   {
     "id": "breath-retention",
     "name": "Breath retention",
     "tags": [],
-    "description": "Learn how sustained holds can affect blood pressure.",
+    "description": "Kumbhaka · three optional one-second pauses at a gentle pace.",
     "instructions": "Kumbhaka can increase pressure and lead to fainting.",
     "measured": "Blood pressure increased during holds in one small physiology study. Timing matters when comparing results.",
     "reported": "The study does not establish a calming or energy benefit. Holds can feel uncomfortable.",
@@ -461,7 +692,72 @@
         "url": "https://www.reddit.com/r/Meditation/comments/1t6gn25"
       }
     ],
-    "alternative": "extended-exhale"
+    "plan": {
+      "kind": "Short practice",
+      "caution": "Skip if pregnant or if you have high blood pressure, heart disease, seizures, vertigo, hernia, recent surgery or a history of fainting. If unsure, ask a clinician first. Never combine this with fast breathing. Skip the pause at any urge to breathe.",
+      "stages": [
+        {
+          "cue": "Settle",
+          "note": "Sit upright with support. Relax your shoulders and breathe naturally.",
+          "seconds": 10
+        },
+        {
+          "cue": "Prepare",
+          "note": "After a normal inhale, pause briefly only if effortless. Never bear down.",
+          "seconds": 8
+        },
+        {
+          "cue": "Inhale",
+          "note": "Take a normal, easy breath.",
+          "seconds": 3
+        },
+        {
+          "cue": "Pause",
+          "note": "Optional. Release immediately if uncomfortable.",
+          "seconds": 1
+        },
+        {
+          "cue": "Exhale",
+          "note": "Relax and let the air out naturally.",
+          "seconds": 4
+        },
+        {
+          "cue": "Inhale",
+          "note": "Take a normal, easy breath.",
+          "seconds": 3
+        },
+        {
+          "cue": "Pause",
+          "note": "Optional. Release immediately if uncomfortable.",
+          "seconds": 1
+        },
+        {
+          "cue": "Exhale",
+          "note": "Relax and let the air out naturally.",
+          "seconds": 4
+        },
+        {
+          "cue": "Inhale",
+          "note": "Take a normal, easy breath.",
+          "seconds": 3
+        },
+        {
+          "cue": "Pause",
+          "note": "Optional. Release immediately if uncomfortable.",
+          "seconds": 1
+        },
+        {
+          "cue": "Exhale",
+          "note": "Relax and let the air out naturally.",
+          "seconds": 4
+        },
+        {
+          "cue": "Recover",
+          "note": "Release all effort. Let breathing return to its natural rhythm.",
+          "seconds": 25
+        }
+      ]
+    }
   },
   {
     "id": "pursed-lip-breathing",
@@ -502,7 +798,7 @@
     "tags": [
       "Breath"
     ],
-    "description": "Learn about reduced-volume breathing for asthma.",
+    "description": "Buteyko basics · quiet nasal breathing without holds.",
     "instructions": "Ask a respiratory professional about retraining. Continue prescribed medicines.",
     "measured": "An asthma trial found less reliever use without clear improvement in lung function or airway responsiveness.",
     "reported": "People reported fewer asthma symptoms at six months. This is an add-on to asthma care.",
@@ -515,9 +811,48 @@
       {
         "title": "Cleveland Clinic",
         "url": "https://www.cochrane.org/evidence/CD001277_breathing-exercises-asthma"
+      },
+      {
+        "title": "Practice guidance",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12885982/"
       }
     ],
-    "alternative": "belly-breathing"
+    "plan": {
+      "kind": "Gentle practice",
+      "caution": "For stable breathing only. Never use during an asthma attack. Follow your asthma plan and avoid air hunger.",
+      "stages": [
+        {
+          "cue": "Settle",
+          "note": "Sit upright with support. Relax your shoulders and breathe naturally.",
+          "seconds": 10
+        },
+        {
+          "cue": "Notice",
+          "note": "Notice the airflow at your nostrils. Keep your mouth closed only if easy.",
+          "seconds": 15
+        },
+        {
+          "cue": "Soften",
+          "note": "Let each nasal breath become a little quieter. Keep a comfortable rhythm without pauses.",
+          "seconds": 20
+        },
+        {
+          "cue": "Check in",
+          "note": "Relax the jaw. If you want more air, return to normal breathing immediately.",
+          "seconds": 10
+        },
+        {
+          "cue": "Quiet breath",
+          "note": "Allow small, silent breaths through your nose at your own pace.",
+          "seconds": 20
+        },
+        {
+          "cue": "Recover",
+          "note": "Release all effort. Let breathing return to its natural rhythm.",
+          "seconds": 25
+        }
+      ]
+    }
   },
   {
     "id": "inspiratory-muscle-training",
@@ -526,7 +861,7 @@
       "Heart",
       "Breath"
     ],
-    "description": "Explore training against resistance with a device.",
+    "description": "Follow your prescribed set with device setup and rest cues.",
     "instructions": "Resistance needs individual calibration. Ask your clinician to select the device and load.",
     "measured": "A six-week trial in 36 adults aged 50–79 with elevated systolic pressure found lower systolic pressure and better blood vessel function.",
     "reported": "This trial does not establish an immediate sensation of calm or extra energy.",
@@ -535,9 +870,43 @@
       {
         "title": "Study 34184544",
         "url": "https://pubmed.ncbi.nlm.nih.gov/34184544/"
+      },
+      {
+        "title": "Practice guidance",
+        "url": "https://www.southtees.nhs.uk/resources/inspiratory-muscle-training-imt-using-powerbreathe-medic/"
       }
     ],
-    "alternative": "slow-paced-breathing"
+    "plan": {
+      "kind": "Device companion",
+      "caution": "Requires a calibrated inspiratory trainer and a clinician-provided plan. Use your prescribed load, repetition count and rest periods.",
+      "stages": [
+        {
+          "cue": "Setup",
+          "note": "Sit upright. Check the trainer and confirm the resistance matches your prescription.",
+          "seconds": 0
+        },
+        {
+          "cue": "Seal",
+          "note": "Fit the mouthpiece as instructed. Make a comfortable seal with your lips.",
+          "seconds": 0
+        },
+        {
+          "cue": "Your set",
+          "note": "Inhale against the resistance and exhale as directed for your device. Follow your prescribed pace and repetitions. Advance when your set is complete.",
+          "seconds": 0
+        },
+        {
+          "cue": "Rest",
+          "note": "Remove the mouthpiece. Breathe normally for your prescribed rest period.",
+          "seconds": 0
+        },
+        {
+          "cue": "Finish",
+          "note": "Clean the trainer according to its instructions after your last set.",
+          "seconds": 0
+        }
+      ]
+    }
   },
   {
     "id": "sudarshan-kriya",
@@ -546,7 +915,7 @@
       "Mood",
       "Calm"
     ],
-    "description": "Explore research on the SKY breathing program.",
+    "description": "Follow your taught SKY sequence with preparation and rest cues.",
     "instructions": "Learn the full sequence with a trained instructor.",
     "measured": "The university trial focused on questionnaire outcomes. It cannot isolate one breathing rhythm from the broader program.",
     "reported": "Students reported less stress and depression and more positive emotion, mindfulness and social connection versus controls.",
@@ -555,8 +924,42 @@
       {
         "title": "Study 32760296",
         "url": "https://pubmed.ncbi.nlm.nih.gov/32760296/"
+      },
+      {
+        "title": "Practice guidance",
+        "url": "https://www.artofliving.org/in-en/about-us/sudarshan-kriya/questions-answered"
       }
     ],
-    "alternative": "slow-paced-breathing"
+    "plan": {
+      "kind": "Instructor companion",
+      "caution": "For use with your instructor or a previously taught home practice. The instructor provides the full sequence and rhythms.",
+      "stages": [
+        {
+          "cue": "Prepare",
+          "note": "Sit comfortably in a quiet space. Have your instructor or home practice instructions ready.",
+          "seconds": 0
+        },
+        {
+          "cue": "Warm up",
+          "note": "Follow the preparatory breathing you were taught. Keep the neck and shoulders relaxed.",
+          "seconds": 0
+        },
+        {
+          "cue": "Kriya",
+          "note": "Follow the sequence and rhythms from your SKY instructor. Advance only after completing the sequence.",
+          "seconds": 0
+        },
+        {
+          "cue": "Rest",
+          "note": "Let the breath settle. Remain at rest for the time your instructor recommends.",
+          "seconds": 0
+        },
+        {
+          "cue": "Return",
+          "note": "Gently notice your surroundings and open your eyes when ready.",
+          "seconds": 10
+        }
+      ]
+    }
   }
 ]
