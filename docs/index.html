@@ -96,7 +96,18 @@ function openPractice(i){
  r.querySelector('h2').remove();r.querySelector('small').remove()
  r.querySelectorAll('a').forEach(a=>{a.target='_blank';a.rel='noopener'})
  phases=labels[i]||['Inhale','Exhale'];seconds=dur
- m.innerHTML='<div class=row><span class=eyebrow>'+(guide?'Guided practice':'Learn · no timer')+'</span><button class=plain aria-label="Close" onclick="document.getElementById(&quot;modal&quot;).close()">'+icon('close')+'</button></div><h2>'+name+'</h2>'+(guide?'<b>'+dur.map((d,j)=>phases[j]+' '+d+'s').join(' · ')+'</b>':'')+'<p>'+tip+'</p><details><summary>Benefits & evidence</summary>'+r.innerHTML+'</details><small>'+(guide?'Stay comfortable. Stop and breathe normally if dizzy, breathless or anxious. Never practice while driving or in water.':'This practice calls for extra precautions, instruction or equipment. The guided option below is a different exercise.')+'</small><div class=controls>'+(guide? (records[i].rounds?records[i].rounds+' rounds · '+records[i].rounds*dur.reduce((a,b)=>a+b)+' sec':'<select aria-label="Duration" id=duration><option value=60>~1 min</option><option value=180 selected>~3 min</option><option value=300>~5 min</option><option value=600>~10 min</option></select>')+'<button class=primary onclick="begin()">'+icon('play')+' Begin session</button>':'<button class=primary onclick="openPractice('+dur[0]+')">Try '+data[dur[0]][0].toLowerCase()+'</button>')+'</div>'
+ m.innerHTML='<div class=row><span class=eyebrow>'+(guide?'Guided practice':'Learn · no timer')+'</span><button class=plain aria-label="Close" onclick="document.getElementById(&quot;modal&quot;).close()">'+icon('close')+'</button></div><h2>'+name+'</h2>'
+ const evidence='<summary>Benefits &amp; evidence</summary>'+r.innerHTML
+ if(guide){
+  m.innerHTML+='<b>'+dur.map((d,j)=>phases[j]+' '+d+'s').join(' · ')+'</b>'+'<p>'+tip+'</p><details>'+evidence+'</details><small>Stay comfortable. Stop and breathe normally if dizzy, breathless or anxious. Never practice while driving or in water.</small>'
+  const durationOptions=(records[i].rounds?records[i].rounds+' rounds · '+records[i].rounds*dur.reduce((a,b)=>a+b)+' sec':'<select aria-label="Duration" id=duration><option value=60>~1 min</option><option value=180 selected>~3 min</option><option value=300>~5 min</option><option value=600>~10 min</option></select>')
+  m.innerHTML+='<div class=controls>'+durationOptions+'<button class=primary onclick="begin()">'+icon('play')+' Begin session</button></div>'
+ }else{
+  const other=dur[0]
+  m.innerHTML+='<p>'+tip+'</p><details open>'+evidence+'</details>'+
+   '<details><summary>Explore a different guided exercise</summary><p>'+data[other][2]+'</p><button onclick="openPractice('+other+')">View '+data[other][0]+'</button></details>'+
+   '<button class=primary onclick="this.closest(&quot;dialog&quot;).close()">Back to exercises</button>'
+ }
  if(guide)m.querySelector('.controls').insertAdjacentHTML('beforebegin',moodMenu('beforeMood','Mood before'))
  if(!m.open)m.showModal();m.scrollTop=0
 }

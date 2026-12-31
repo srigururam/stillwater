@@ -353,7 +353,7 @@
       "Focus"
     ],
     "description": "Explore the evidence on alertness and vigor.",
-    "instructions": "Kapalabhati uses active exhales. Blood pressure can rise. For a gentler focus exercise try belly breathing.",
+    "instructions": "In Kapalabhati, the abdominal muscles contract for a short, active exhale and relax so air flows back in naturally. Blood pressure can rise during practice. Learn the technique with a qualified instructor.",
     "measured": "Heart rate and blood pressure can rise during Kapalabhati. In a 30-person study of rapid yoga breathing, attention scores and diastolic pressure rose afterward.",
     "reported": "Participants reported more mental energy and less negative mood after the rapid session. No evidence here of all-day energy.",
     "anecdote": "",
@@ -376,7 +376,7 @@
       "Energy"
     ],
     "description": "Learn about the activating effects of Bhastrika.",
-    "instructions": "Both phases are forceful. Evidence for better energy is limited and pressure can rise. Consider gentle humming for attention.",
+    "instructions": "Both phases are forceful. Evidence for better energy is limited and pressure can rise.",
     "measured": "Pulse and diastolic pressure rose during one protocol. A separate study found fewer premature responses on a reaction task.",
     "reported": "Better impulse control on one task does not tell us whether people felt alert or less tired.",
     "anecdote": "",
@@ -399,7 +399,7 @@
       "Energy"
     ],
     "description": "Explore why some people report a burst of energy.",
-    "instructions": "Wim Hof–style sessions can cause dizziness and fainting. Never practice in water, standing or driving. A gentle focus alternative is belly breathing.",
+    "instructions": "Wim Hof–style sessions can cause dizziness and fainting. Never practice in water, standing or driving.",
     "measured": "Overbreathing can lower carbon dioxide and cause tingling or lightheadedness. These sensations are unreliable indicators of benefit.",
     "reported": "In 200 young adults, three weeks of intensive practice did not outperform a gentler breathing comparison on stress, anxiety or sleep impairment.",
     "anecdote": "One person reported early bursts of energy and focus that faded within days, with fatigue on some days. Cold showers also featured.",
@@ -426,7 +426,7 @@
       "Mood"
     ],
     "description": "Understand intense experiences and their limits.",
-    "instructions": "Conscious connected or Holotropic sessions can cause altered awareness. For a gentle mood practice try cyclic sighing.",
+    "instructions": "Conscious connected or Holotropic sessions can cause altered awareness.",
     "measured": "A session study linked lower exhaled carbon dioxide to stronger altered states. This association cannot establish a treatment effect.",
     "reported": "Some participants reported a changed sense of self. An intense experience does not establish lasting emotional recovery.",
     "anecdote": "",
@@ -447,7 +447,7 @@
     "name": "Breath retention",
     "tags": [],
     "description": "Learn how sustained holds can affect blood pressure.",
-    "instructions": "Kumbhaka can increase pressure and lead to fainting. For relaxation try an easy extended exhale.",
+    "instructions": "Kumbhaka can increase pressure and lead to fainting.",
     "measured": "Blood pressure increased during holds in one small physiology study. Timing matters when comparing results.",
     "reported": "The study does not establish a calming or energy benefit. Holds can feel uncomfortable.",
     "anecdote": "A 4‑7‑8 practitioner specifically identified holding as anxiety-provoking.",
@@ -503,7 +503,7 @@
       "Breath"
     ],
     "description": "Learn about reduced-volume breathing for asthma.",
-    "instructions": "Ask a respiratory professional about retraining. Continue prescribed medicines. The alternative below is for relaxation only.",
+    "instructions": "Ask a respiratory professional about retraining. Continue prescribed medicines.",
     "measured": "An asthma trial found less reliever use without clear improvement in lung function or airway responsiveness.",
     "reported": "People reported fewer asthma symptoms at six months. This is an add-on to asthma care.",
     "anecdote": "",
@@ -527,7 +527,7 @@
       "Breath"
     ],
     "description": "Explore training against resistance with a device.",
-    "instructions": "Resistance needs individual calibration. Ask your clinician to select the device and load. For a device-free relaxation session try paced breathing.",
+    "instructions": "Resistance needs individual calibration. Ask your clinician to select the device and load.",
     "measured": "A six-week trial in 36 adults aged 50–79 with elevated systolic pressure found lower systolic pressure and better blood vessel function.",
     "reported": "This trial does not establish an immediate sensation of calm or extra energy.",
     "anecdote": "",
@@ -547,7 +547,7 @@
       "Calm"
     ],
     "description": "Explore research on the SKY breathing program.",
-    "instructions": "Learn the full sequence with a trained instructor. Try simple paced breathing as a separate everyday practice.",
+    "instructions": "Learn the full sequence with a trained instructor.",
     "measured": "The university trial focused on questionnaire outcomes. It cannot isolate one breathing rhythm from the broader program.",
     "reported": "Students reported less stress and depression and more positive emotion, mindfulness and social connection versus controls.",
     "anecdote": "",
